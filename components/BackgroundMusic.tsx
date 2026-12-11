@@ -24,7 +24,7 @@ export const BackgroundMusic = forwardRef<
   BackgroundMusicHandle,
   BackgroundMusicProps
 >(function BackgroundMusic(
-  { src = "/music/Mehabooba.mpeg", showButton = true },
+  { src = "/music/Mehabooba.mp3", showButton = true },
   ref
 ) {
   const audioRef = useRef<HTMLAudioElement | null>(null);

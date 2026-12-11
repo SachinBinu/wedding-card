@@ -23,7 +23,7 @@ export function WeddingInvitationApp() {
     <>
       <BackgroundMusic
         ref={musicRef}
-        src="/music/Mehabooba.mpeg"
+        src="/music/Mehabooba.mp3"
         showButton={isOpened}
       />
 
