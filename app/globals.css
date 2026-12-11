@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #F8F4EB;
+  --color-ivory-dark: #EFE6D5;
+  --color-sandalwood: #E5D8C1;
+  --color-gold: #B08D57;
+  --color-gold-light: #C9A96E;
+  --color-gold-dark: #8F6E3C;
+  --color-burgundy: #713C42;
+  --color-burgundy-dark: #5A2D32;
+  --color-brown: #49382E;
+  --color-brown-muted: #6D584B;
+  --color-lotus: #D99A9E;
+  --color-lotus-light: #E8B8BB;
+  --color-lotus-dark: #C47F85;
+
+  --font-heading: var(--font-cormorant), Georgia, serif;
+  --font-script: var(--font-tangerine), Georgia, cursive;
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-poppins), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: #F8F4EB;
+  color: #49382E;
+}
+
+body {
+  overflow-x: clip;
+  background-color: #F8F4EB;
+  color: #49382E;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle handmade invitation paper texture */
+.paper-texture {
+  background-color: #F8F4EB;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 252, 245, 0.7) 0%, transparent 70%),
+    radial-gradient(ellipse at 50% 100%, rgba(229, 216, 193, 0.35) 0%, transparent 70%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+.sandalwood-texture {
+  background-color: #EFE6D5;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(248, 244, 235, 0.5) 0%, rgba(229, 216, 193, 0.4) 100%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise2)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Kerala Kasavu-inspired subtle gold border accent */
+.kasavu-border {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #B08D57 0px,
+    #B08D57 12px,
+    #C9A96E 12px,
+    #C9A96E 16px,
+    transparent 16px,
+    transparent 20px
+  );
+}
+
+/* Custom selection styling */
+::selection {
+  background-color: rgba(217, 154, 158, 0.3);
+  color: #49382E;
+}
+
+/* Focus-visible ring for accessibility */
+:focus-visible {
+  outline: 2px solid #B08D57;
+  outline-offset: 3px;
+}
