@@ -135,13 +135,13 @@ export function MainInvitation() {
               </p>
             </div>
 
-            {/* Bride & Groom Names — Primary Visual Focus */}
+            {/* Groom & Bride Names — Primary Visual Focus */}
             <div className="my-8 sm:my-10 space-y-2 sm:space-y-3">
               <h2
                 className="font-script font-bold text-brown leading-[1.18] tracking-normal px-2 break-words"
                 style={{ fontSize: "clamp(3.1rem, 8.5vw, 6.25rem)" }}
               >
-                {weddingConfig.couple.bride.name}
+                {weddingConfig.couple.groom.name}
               </h2>
 
               <div className="flex items-center justify-center gap-3 py-1">
@@ -156,23 +156,23 @@ export function MainInvitation() {
                 className="font-script font-bold text-brown leading-[1.18] tracking-normal px-2 break-words"
                 style={{ fontSize: "clamp(3.1rem, 8.5vw, 6.25rem)" }}
               >
-                {weddingConfig.couple.groom.name}
+                {weddingConfig.couple.bride.name}
               </h2>
             </div>
 
-            {/* Groom's Parents & Residence */}
+            {/* Bride's Parents & Residence */}
             <div className="space-y-1 text-brown">
               <p
                 className="font-heading font-medium text-brown"
                 style={{ fontSize: "clamp(1.05rem, 2.1vw, 1.25rem)" }}
               >
-                {weddingConfig.couple.groom.parents}
+                {weddingConfig.couple.bride.parents}
               </p>
               <p
                 className="font-sans font-light text-brown-muted"
                 style={{ fontSize: "clamp(0.875rem, 1.5vw, 1rem)" }}
               >
-                {weddingConfig.couple.groom.residence}
+                {weddingConfig.couple.bride.residence}
               </p>
             </div>
 

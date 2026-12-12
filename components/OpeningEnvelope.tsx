@@ -118,8 +118,8 @@ export function OpeningEnvelope({
                 {weddingConfig.title}
               </p>
               <p className="font-script text-3xl sm:text-4xl font-bold text-brown mt-1">
-                {weddingConfig.couple.bride.shortName} &amp;{" "}
-                {weddingConfig.couple.groom.shortName}
+                {weddingConfig.couple.groom.shortName} &amp;{" "}
+                {weddingConfig.couple.bride.shortName}
               </p>
               <p className="font-sans text-[11px] sm:text-xs text-brown-muted mt-1">
                 {weddingConfig.wedding.date}
@@ -232,8 +232,8 @@ export function OpeningEnvelope({
             <p className="font-heading italic text-base sm:text-lg text-brown-muted mb-4">
               You are cordially invited to the wedding of{" "}
               <span className="font-semibold not-italic text-burgundy">
-                {weddingConfig.couple.bride.shortName} &amp;{" "}
-                {weddingConfig.couple.groom.shortName}
+                {weddingConfig.couple.groom.shortName} &amp;{" "}
+                {weddingConfig.couple.bride.shortName}
               </span>
             </p>
 

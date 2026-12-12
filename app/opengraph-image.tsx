@@ -74,7 +74,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.15,
             }}
           >
-            {weddingConfig.couple.bride.name}
+            {weddingConfig.couple.groom.name}
           </div>
           <div
             style={{
@@ -95,7 +95,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.15,
             }}
           >
-            {weddingConfig.couple.groom.name}
+            {weddingConfig.couple.bride.name}
           </div>
           <div
             style={{

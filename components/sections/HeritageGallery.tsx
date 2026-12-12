@@ -81,8 +81,8 @@ export function HeritageGallery() {
           <p className="font-heading italic text-base sm:text-lg text-brown-muted">
             Celebrating the union of{" "}
             <span className="text-burgundy font-medium not-italic">
-              {weddingConfig.couple.bride.shortName} &amp;{" "}
-              {weddingConfig.couple.groom.shortName}
+              {weddingConfig.couple.groom.shortName} &amp;{" "}
+              {weddingConfig.couple.bride.shortName}
             </span>{" "}
             in traditional Kerala splendour.
           </p>

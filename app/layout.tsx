@@ -49,13 +49,13 @@ export const metadata: Metadata = {
     description: weddingConfig.meta.ogDescription,
     type: "website",
     locale: "en_IN",
-    siteName: "Aparna & Rohith Wedding",
+    siteName: "Rohith & Aparna Wedding",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Aparna A. S. & Rohith B. Wedding Invitation",
+        alt: "Rohith B. & Aparna A. S. Wedding Invitation",
       },
     ],
   },
