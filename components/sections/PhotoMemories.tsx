@@ -33,10 +33,10 @@ const POLAROID_PHOTOS: PolaroidPhoto[] = [
   },
   {
     id: "polaroid-two",
-    src: "/images/WhatsApp Image 2026-12-11 at 5.07.23 PM.jpeg",
+    src: "/images/Illustrated Couple Portrait in Green.png",
     alt: `${weddingConfig.couple.groom.shortName} and ${weddingConfig.couple.bride.shortName} — ${weddingConfig.wedding.date}`,
-    width: 2471,
-    height: 3210,
+    width: 1086,
+    height: 1448,
     caption: weddingConfig.wedding.date,
     subCaption: weddingConfig.wedding.venueSubName,
     tiltClass: "rotate-1 sm:rotate-2",
