@@ -31,16 +31,6 @@ const POLAROID_PHOTOS: PolaroidPhoto[] = [
     subCaption: weddingConfig.title,
     tiltClass: "-rotate-1 sm:-rotate-2",
   },
-  {
-    id: "polaroid-two",
-    src: "/images/Illustrated Couple Portrait in Green.png",
-    alt: `${weddingConfig.couple.groom.shortName} and ${weddingConfig.couple.bride.shortName} — ${weddingConfig.wedding.date}`,
-    width: 1086,
-    height: 1448,
-    caption: weddingConfig.wedding.date,
-    subCaption: weddingConfig.wedding.venueSubName,
-    tiltClass: "rotate-1 sm:rotate-2",
-  },
 ];
 
 export function PhotoMemories() {
@@ -65,7 +55,7 @@ export function PhotoMemories() {
           <LotusDivider className="mt-4 max-w-[200px] mx-auto" />
         </MotionReveal>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-12 md:gap-12 lg:gap-16 items-center justify-items-center max-w-3xl mx-auto py-2">
+        <div className="flex justify-center py-2">
           {POLAROID_PHOTOS.map((photo, index) => (
             <MotionReveal
               key={photo.id}
